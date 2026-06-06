@@ -1,0 +1,8 @@
+{
+  "name": "WRP Construtora e Engenharia",
+  "description": "Site oficial premium de engenharia da WRP Construtora, fundada pelo Engenheiro Wilian Ramos (CREA-MG). Atuando com qualidade, agilidade, pontualidade e confiabilidade na construção civil de alto padrão em Minas Gerais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
